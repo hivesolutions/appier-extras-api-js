@@ -15,6 +15,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 * Renamed repository to `appier-extras-api-js`
 * Titles in the steps of the CI workflows
+* Line endings of the files normalized to LF
 
 ### Fixed
 
